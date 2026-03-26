@@ -29,6 +29,11 @@ include(GNUInstallDirs)
 #############################
 # Compiled binaries folders #
 #############################
+# usare vcpkg CMAKE_TOOLCHAIN_FILE: per ora ho cablato a mano i percorsi di openssl
+set(OPENSSL_ROOT_DIR C:/Users/fcont/Documents/GitHub/tools/vcpkg/packages/openssl_x64-windows)
+set(OPENSSL_INCLUDE_DIR C:/Users/fcont/Documents/GitHub/tools/vcpkg/packages/openssl_x64-windows/include)
+set(OPENSSL_CRYPTO_LIBRARY C:/Users/fcont/Documents/GitHub/tools/vcpkg/packages/openssl_x64-windows/lib/libcrypto.lib)
+set(OPENSSL_SSL_LIBRARY C:/Users/fcont/Documents/GitHub/tools/vcpkg/packages/openssl_x64-windows/lib/libssl.lib)
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
