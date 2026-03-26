@@ -2,7 +2,7 @@
 Language:        Cpp
 BasedOnStyle:    llvm
 IndentWidth:     4
-ColumnLimit:     90
+ColumnLimit:     300
 SpacesBeforeTrailingComments: 2
 ForEachMacros:   [ foreach, LIST_FOREACH, LIST_FOREACH_SAFE ]
 DisableFormat:   false
@@ -12,7 +12,7 @@ SpaceBeforeParens: Never
 
 # Format function declarations
 BinPackParameters: true
-AllowAllParametersOfDeclarationOnNextLine: true
+AllowAllParametersOfDeclarationOnNextLine: false
 AlignAfterOpenBracket: Align
 AlwaysBreakAfterReturnType: All
 
